@@ -72,7 +72,6 @@ With 2 tasks, a full run is 18 worker sessions and 2 judge sessions. Use a cheap
 | Path | Purpose |
 |---|---|
 | [skills/prune-agent-context/SKILL.md](skills/prune-agent-context/SKILL.md) | The complete single-file skill (frontmatter, 4 phases, completion gates, and guardrails). |
-| [tests/test_skill_spec.py](tests/test_skill_spec.py) | Validates `agentskills.io` frontmatter, markdown links, single-file packaging, and leak checks. |
 
 ## License
 
